@@ -1,0 +1,276 @@
+   * {
+       padding: 0;
+       margin: 0;
+       box-sizing: border-box;
+       font-family: sans-serif;
+       color: #d8e4f0;
+   }
+
+   /* :root {
+    --background-color: #020c19;
+    --default-color: #fafdff;
+    --heading-color: #ffffff;
+    --accent-color: #208bf4;
+    --surface-color: #141e2b;
+    --contrast-color: #ffffff;
+} */
+
+   /* navbar */
+
+   body {
+       background-color: #020c19;
+   }
+
+   #navbar {
+       width: 100vw;
+       /* height: 10vh; */
+       background-color: #0c1623;
+       display: flex;
+       color: white;
+       justify-content: space-between;
+       align-items: center;
+       padding: 15px 100px;
+       transition: all 0.5s;
+       z-index: 997;
+
+
+   }
+
+   .nav-forma h1 {
+       font-size: 30px;
+
+   }
+
+   .nav-forma h1 span {
+
+       font-size: 34px;
+       color: #208bf4;
+       border-radius: 50%;
+   }
+
+   .nav-menu {
+       display: flex;
+       gap: 25px;
+
+
+   }
+
+   .nav-menu li {
+       list-style: none;
+   }
+
+   .nav-menu a {
+       text-decoration: none;
+       color: #d8e4f0;
+       font-size: 17px;
+       /* font-family: "Montserrat", sans-serif; */
+       font-weight: 500;
+
+
+   }
+
+   .nav-menu li:hover {
+       text-decoration: underline;
+       color: #208bf4;
+   }
+
+   .get {
+       /* width: 100px;
+        height: 40px; */
+       color: white;
+       background-color: #208bf4;
+       border: none;
+       border-radius: 5px;
+       font-size: 14px;
+       padding: 8px 26px;
+       font-weight: 400;
+       cursor: pointer;
+   }
+
+   .get button:hover {
+       background-color: #1475d6;
+
+
+   }
+
+   .menu-btn {
+       display: none;
+       background: none;
+       border: none;
+       color: white;
+       font-size: 28px;
+       cursor: pointer;
+
+
+   }
+
+
+   .get-btn {
+       display: flex;
+       gap: 20px;
+
+   }
+
+
+   @media(max-width:992px) {
+       .nav-menu {
+           display: none;
+           flex-direction: column;
+           position: absolute;
+           z-index: 999;
+           top: 60px;
+           left: 0px;
+           width: 95%;
+           background-color: #1b2634;
+           padding: 20px;
+           gap: 15px;
+           border-radius: 5px;
+           color: #fafdff;
+           margin: 5px 20px;
+
+
+
+       }
+
+       #navbar {
+           padding: 15px 15px;
+       }
+
+       .nav-menu a:hover {
+           color: #208bf4;
+
+       }
+
+       .menu-btn {
+           display: block;
+       }
+
+       .nav-menu.show {
+           display: flex;
+
+
+       }
+
+   }
+
+   @media(max-width:338px) {
+       .nav-forma h1 {
+           font-size: 25px;
+       }
+
+       .get {
+           padding: 8px 8px;
+       }
+
+
+   }
+
+
+   @media(max-width:500px) {
+       #navbar {
+           padding: 15px 10px;
+           gap: 40px;
+       }
+
+       .nav-forma {
+           display: flex;
+       }
+
+
+   }
+
+   /* section */
+
+   section {
+       padding: 96px 85px;
+   }
+
+   .hero-badge {
+       display: inline-flex;
+       align-items: center;
+       font-size: 14px;
+       font-weight: 500;
+
+   }
+
+
+   .badge {
+       width: 12vw;
+       background: #0c1623;
+       border: 2px solid #1b2634;
+       border-radius: 50px;
+       color: #208bf4;
+       padding: 5px 10px;
+       margin-bottom: 15px;
+
+
+
+   }
+
+   .hero-texts {
+       width: 48vw;
+
+   }
+
+   .hero-texts h1 {
+       font-size: 3.2rem;
+       padding-bottom: 10px;
+       font-weight: 700px;
+       line-height: 1.2;
+
+   }
+
+   .hero-texts p {
+       font-size: 18px;
+       padding-bottom: 10px;
+       line-height: 1.6;
+       margin-bottom: 32px;
+
+   }
+
+   .hero-butns{
+     gap: 100px;
+     
+   }
+
+   .Trial-btn{
+    background-color: #208bf4;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 16px 32px;
+    transition: all 0.3s ease;
+    margin: 0px 15px 0px 0px;
+
+   }
+
+   .demo-btn{
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 16px 32px;
+    /* transition: all 0.4s ease; */
+    background-color: #020c19;
+    color: #fafdff;
+    border: 1px solid #d8e4f0;
+    }
+
+    
+    .demo-btn i{
+        font-size: 20px;
+        color: white;
+        border-radius: 50%;
+        border: none;
+    }
+
+    .demo-btn:hover{
+        border: 2px solid #1475d6;
+        color: #1475d6;
+        cursor: pointer;
+            transform: translateY(-2px);
+
+
+    }
+        
+    
